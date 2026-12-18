@@ -23,3 +23,5 @@ JavaFX modules not found (`Error: JavaFX runtime components are missing`)
 Make sure your IDE/run configuration includes the JavaFX VM options pointing to your local SDK:
 JDK and JavaFX version mismatch
 Use a matching JavaFX SDK version for your installed JDK (or a JDK bundle that includes JavaFX).
+Invalid number input when adding a book
+Enter a positive integer for Pages (Printed Book) and a positive decimal number for File Size (MB) (E-Book). Letters or empty fields trigger a validation alert.
