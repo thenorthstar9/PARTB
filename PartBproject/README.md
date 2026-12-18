@@ -25,3 +25,8 @@ JDK and JavaFX version mismatch
 Use a matching JavaFX SDK version for your installed JDK (or a JDK bundle that includes JavaFX).
 Invalid number input when adding a book
 Enter a positive integer for Pages (Printed Book) and a positive decimal number for File Size (MB) (E-Book). Letters or empty fields trigger a validation alert.
+Duplicate Book ID error
+Each book must have a unique ID (case-insensitive). Use a different ID or delete the existing record first using Delete by ID.
+
+Corrupted or manually edited library_data.csv
+Avoid adding extra commas inside book titles, authors, or categories. If loading fails, delete or fix the malformed line in library_data.csv and restart the application.
