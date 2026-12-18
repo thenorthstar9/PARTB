@@ -21,3 +21,5 @@ Compile and run `LibraryApp` with JavaFX SDK module options: `--module-path /pat
 ## problems might meet you:
 JavaFX modules not found (`Error: JavaFX runtime components are missing`)
 Make sure your IDE/run configuration includes the JavaFX VM options pointing to your local SDK:
+JDK and JavaFX version mismatch
+Use a matching JavaFX SDK version for your installed JDK (or a JDK bundle that includes JavaFX).
